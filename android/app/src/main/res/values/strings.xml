@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PokerAlpha</string>
+    <string name="title_activity_main">PokerAlpha</string>
+    <string name="package_name">com.pokeralpha.trainer</string>
+    <string name="custom_url_scheme">com.pokeralpha.trainer</string>
+</resources>
